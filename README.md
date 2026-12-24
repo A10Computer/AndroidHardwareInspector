@@ -20,6 +20,8 @@
 
 Für alle, die z.B. ein gebrauchtes Handy kaufen, eins weitergeben oder einfach wissen wollen, was mit dem eigenen los ist: Die App liest aus, was Android hergibt, und hat Tests für alles, was man anfassen kann.
 
+Tool-Webseite und Download: https://alpha10.de/en/tools/Alpha10-Android-Hardware-Inspector.php
+
 ### ✨ Funktionen
 
 - 📋 **Gerätedaten** – Modell, Android-Version, Patchstand, CPU, RAM, Speicher, Display, Kameras, Sensoren
@@ -47,17 +49,13 @@ Die App hat keine Internet-Berechtigung und schickt nichts weg. IMEI, IMSI und T
 
 ### ⚖️ Haftungsausschluss
 
-Nutzung auf eigene Verantwortung. Die Werte kommen von Android und vom Hersteller und können fehlen oder falsch sein. Keine Gewähr. Mehr dazu in der [Readme.pdf](Readme.pdf).
+Nutzung auf eigene Verantwortung. Die Werte kommen von Android und vom Hersteller und können fehlen oder falsch sein. Keine Gewähr!
 
 ### 📜 Lizenz
 
 **Freeware** – kostenlos für Privatpersonen (private Nutzung), gemeinnützige Vereine und Schulen.
 **Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
-Die APK darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt) – auch in der App unten unter „Lizenz“.
-
-### ☕ Unterstützen
-
-Wenn dir die App was gebracht hat: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
+Die APK darf **unverändert und kostenlos** weitergegeben werden. 
 
 ---
 
@@ -92,17 +90,22 @@ The app has no internet permission and sends nothing anywhere. IMEI, IMSI and ph
 
 ### ⚖️ Disclaimer
 
-Use at your own risk. The values come from Android and the manufacturer and may be missing or wrong. No warranty. More in [Readme.pdf](Readme.pdf).
-
+Use at your own risk. The values come from Android and the manufacturer and may be missing or wrong. No warranty!
 ### 📜 License
 
 **Freeware** – free for private individuals (private use), non-profit associations and schools.
 **Commercial use is not permitted** (companies, self-employed persons for their work, business devices) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
-The APK may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt) – also in the app at the bottom under "License".
+
 
 ### ☕ Support
 
 If the app helped you out: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
+
+
+## Tool-Website and Download ##
+
+https://alpha10.de/en/tools/Alpha10-Android-Hardware-Inspector.php
+
 
 ---
 
@@ -137,18 +140,13 @@ La app no tiene permiso de Internet y no envía nada. Nunca muestra el IMEI, el 
 
 ### ⚖️ Exención de responsabilidad
 
-Uso bajo tu propia responsabilidad. Los valores vienen de Android y del fabricante y pueden faltar o ser incorrectos. Sin garantía. Más información (en alemán e inglés) en [Readme.pdf](Readme.pdf).
+Uso bajo tu propia responsabilidad. Los valores vienen de Android y del fabricante y pueden faltar o ser incorrectos. Sin garantía! 
 
 ### 📜 Licencia
 
 **Freeware** – gratuita para particulares (uso privado), asociaciones sin ánimo de lucro y escuelas.
 **No se permite el uso comercial** (empresas, autónomos en su trabajo, dispositivos de empresa) – se puede solicitar una licencia comercial a través de [alpha10.de](https://alpha10.de).
-El APK puede compartirse **sin modificar y de forma gratuita**. Texto completo (en alemán e inglés): [LICENSE.txt](LICENSE.txt) – también en la app, abajo en «Licencia».
-
-### ☕ Apoyar
-
-Si la app te ha sido útil: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
 
 ---
 
-<div align="center"><sub>Alpha10 Android Hardware-Inspector · © Björn Scherf 2026 · alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)</sub></div>
+<div align="center"><sub>Alpha10 Android Hardware-Inspector · © Alpha10.de 2026 </sub></div>
